@@ -1,6 +1,6 @@
 {
   "name": "@mapconductor/react-icons",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Marker icon utilities for MapConductor React SDK",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -30,7 +30,7 @@
   "author": "MapConductor",
   "license": "Apache-2.0",
   "dependencies": {
-    "@mapconductor/js-sdk-core": "^0.3.0"
+    "@mapconductor/js-sdk-core": "^0.5.0"
   },
   "devDependencies": {
     "tsup": "^9.0.0",
