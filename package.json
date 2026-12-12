@@ -18,8 +18,7 @@
   "scripts": {
     "build": "tsup src/index.ts --format cjs,esm --dts",
     "dev": "tsup src/index.ts --format cjs,esm --watch",
-    "clean": "rm -rf dist",
-    "test": "npm run build && node --test test/*.test.cjs"
+    "clean": "rm -rf dist"
   },
   "keywords": [
     "maps",
@@ -30,7 +29,7 @@
   "author": "MapConductor",
   "license": "Apache-2.0",
   "dependencies": {
-    "@mapconductor/js-sdk-core": "^0.5.0"
+    "@mapconductor/js-icons": "^0.6.0"
   },
   "devDependencies": {
     "tsup": "^9.0.0",

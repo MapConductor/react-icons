@@ -1,11 +1,3 @@
-export * from './CircleIcon';
-export * from './FlagIcon';
-export * from './RoundInfoBubbleIcon';
-export * from './RightTailInfoBubbleIcon';
-export * from './MapIconGlyph';
-export * from './CommonMapIcons';
-export * from './PinGlyphIcon';
-export * from './TeardropPinIcon';
-export * from './RoundedSquarePinIcon';
-export * from './ThumbnailPinIcon';
-export * from './PhotoCardPinIcon';
+// The icons live in @mapconductor/js-icons, which has no framework dependency.
+// This package re-exports them unchanged.
+export * from '@mapconductor/js-icons';
