@@ -1,6 +1,6 @@
 {
   "name": "@mapconductor/react-icons",
-  "version": "0.3.0",
+  "version": "0.6.0",
   "description": "Marker icon utilities for MapConductor React SDK",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
